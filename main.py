@@ -11,8 +11,8 @@ from collections import deque
 LAMPORTS = 1_000_000_000
 
 DEFAULTS = dict(
-    min_age=3, max_age=160,
-    rq_lo=4.5, rq_hi=10.0,
+    min_age=3, max_age=900,
+    rq_lo=2.5, rq_hi=20.0,
     buyers=4, vel=1.0, vel_span=80,
     stake_frac=0.08, add_frac=0.5,
     add_step=1.0, max_adds=12,
@@ -21,7 +21,7 @@ DEFAULTS = dict(
     hold_max=2200, rq_drop=0.85,
     brake_dd=0.35, floor_eq=5.5,
     slip=450, sell_cool=6, sell_bps=98,
-    mode="cross", max_cost_rq=10.0, add_cool=2, add_above_avg=0.0,
+    mode="trough", max_cost_rq=10.0, add_cool=2, add_above_avg=0.0,
     smart_need=2, smart_rq=35.0,
 )
 
