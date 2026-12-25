@@ -195,7 +195,7 @@ class Bot:
                 return False
         if p["mode"] != "trough" and c.peak_rq > 0 and c.rq < c.peak_rq * 0.82:
             return False
-        if c.sell_vol > c.buy_vol * 0.85:
+        if c.sell_vol > c.buy_vol * 1.0:
             return False
         mode = p["mode"]
         if mode == "trough":
