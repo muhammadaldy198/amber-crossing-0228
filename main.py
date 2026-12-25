@@ -18,7 +18,7 @@ DEFAULTS = dict(
     add_step=1.0, max_adds=20,
     stop=0.80, trail_arm=1.2, trail=0.055,
     tp_mult=1.8, tp_frac=0.7,
-    hold_max=1000, rq_drop=0.70,
+    hold_max=1050, rq_drop=0.70,
     brake_dd=0.35, floor_eq=5.5,
     slip=300, sell_cool=6, sell_bps=70,
     mode="trough", max_cost_rq=10.0, add_cool=2, add_above_avg=0.0,
