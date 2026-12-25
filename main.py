@@ -20,7 +20,7 @@ DEFAULTS = dict(
     tp_mult=1.8, tp_frac=0.7,
     hold_max=1000, rq_drop=0.70,
     brake_dd=0.35, floor_eq=5.5,
-    slip=300, sell_cool=6, sell_bps=98,
+    slip=300, sell_cool=6, sell_bps=70,
     mode="trough", max_cost_rq=10.0, add_cool=2, add_above_avg=0.0,
     smart_need=2, smart_rq=35.0,
 )
