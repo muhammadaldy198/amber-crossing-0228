@@ -12,7 +12,7 @@ LAMPORTS = 1_000_000_000
 
 DEFAULTS = dict(
     min_age=3, max_age=900,
-    rq_lo=2.5, rq_hi=20.0,
+    rq_lo=1.5, rq_hi=20.0,
     buyers=4, vel=1.75, vel_span=80,
     stake_frac=0.08, add_frac=0.5,
     add_step=1.0, max_adds=20,
