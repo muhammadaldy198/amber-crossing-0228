@@ -16,7 +16,7 @@ DEFAULTS = dict(
     buyers=4, vel=1.75, vel_span=80,
     stake_frac=0.08, add_frac=0.5,
     add_step=1.0, max_adds=20,
-    stop=0.80, trail_arm=1.2, trail=0.06,
+    stop=0.80, trail_arm=1.2, trail=0.055,
     tp_mult=1.8, tp_frac=0.7,
     hold_max=1000, rq_drop=0.70,
     brake_dd=0.35, floor_eq=5.5,
